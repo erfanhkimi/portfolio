@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Erfan Hakimi | Multimedia Computing Student & Developer</title>
-<meta name="description" content="Portfolio of Muhammad Erfan Hakimi, a Multimedia Computing student at UiTM Shah Alam building web apps, machine learning projects, mobile apps and Unity games. Open for software development and machine learning internships.">
+<meta name="description" content="Portfolio of Muhammad Erfan Hakimi, a Multimedia Computing student at UiTM Shah Alam building web apps, machine learning projects, mobile apps and Unity games. Open to internship opportunities, available March to June 2027.">
 <meta name="theme-color" content="#050b1c">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Erfan Hakimi | Multimedia Computing Student & Developer">
-<meta property="og:description" content="Web apps, machine learning, Flutter and Unity projects. Open for software development and machine learning internships.">
+<meta property="og:description" content="Web apps, machine learning, Flutter and Unity projects. Open to internship opportunities, available March to June 2027.">
 <!-- Once hosted, add og:image and og:url here -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,6 +79,7 @@ nav a.cur{border-bottom-color:var(--blue)}
 .pitem[aria-current=true]{border-left-color:var(--blue);background:rgba(255,255,255,.11)}
 .pitem[hidden]{display:none}
 .pitem img{width:44px;height:44px;border-radius:10px;object-fit:cover;background:#fff;flex:none}
+img[src$="mirage.png"]{background:#050b1c}
 #pdetail{min-width:0}
 #pdetail h3{font-size:30px;font-weight:800;margin-bottom:10px}
 .shot{display:block;width:100%;height:320px;object-fit:contain;background:#fff;border-radius:14px;margin-bottom:20px}
@@ -115,6 +116,9 @@ dialog header{position:static;background:none;backdrop-filter:none;border:0;disp
 footer{padding:96px 0 72px}
 footer h2{font-size:clamp(40px,8vw,88px);letter-spacing:-.04em;line-height:1}
 footer p{max-width:52ch}
+.latest{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:36px 0}
+.latest h3{font-size:clamp(26px,3.6vw,40px);font-weight:800;line-height:1.1;margin-bottom:14px}
+.latest>p{max-width:68ch;color:var(--mute);margin:0}
 @media (max-width:860px){
 .wrap{padding:0 20px}
 section{padding-top:64px;scroll-margin-top:110px}
@@ -141,11 +145,19 @@ header nav{order:3;flex:0 0 100%;justify-content:flex-start}
 
 <main>
 <section id="home" class="wrap hero">
-<p class="live"><i></i>Open for software dev and ML internships</p>
+<p class="live"><i></i>Open to internship opportunities, available March to June 2027</p>
 <h1>I build web apps, ML models and games.</h1>
-<div class="intro"><div><p>I’m a final-year Multimedia Computing student at UiTM Shah Alam. My team placed 3rd at the Hacktoberfest Mini Hackathon, where I built the frontend and tested the results of an AI tool that helps ASEAN startups find funding.</p><p>I’ve shipped a price-prediction model with scikit-learn and FastAPI, a Flutter mobile app, PHP web systems and Unity games. During my IT support internship at FELDA’s HR department, I prototyped an exam management system to replace a manual process. I’m looking for a software development or ML internship where I can ship real features and learn from experienced developers.</p><div class="actions"><a class="btn primary" href="#projects">View my projects</a><a class="btn" href="/resume.pdf?v=2" target="_blank" rel="noopener">Open resume (PDF)</a></div></div>
+<div class="intro"><div><p>I’m a final-year Multimedia Computing student at UiTM Shah Alam who likes turning ideas into working software. My teams have placed at two hackathons: 3rd at the Hacktoberfest Mini Hackathon with ASEANconnect, an AI funding matcher where I built the frontend and tested the results, and 2nd runner-up at the Sunway x Kiro Cybersecurity Hackathon with MIRAGE, a cyber deception platform where I handled the AI integration and the video presentation.</p><p>Beyond hackathons, I’ve shipped a price-prediction model with scikit-learn and FastAPI, a Flutter mobile app, PHP web systems and Unity games. At FELDA’s HR department I prototyped an exam management system to replace a manual process. I’m looking for an internship where I can ship real features and learn from experienced developers.</p><div class="actions"><a class="btn primary" href="#projects">View my projects</a><a class="btn" href="/resume.pdf?v=2" target="_blank" rel="noopener">Open resume (PDF)</a></div></div>
 <div class="me"><img src="icons/profile1.jpeg" alt="Muhammad Erfan Hakimi"><h3>Muhammad Erfan Hakimi</h3><span class="muted">Multimedia Computing, UiTM Shah Alam</span><br><a class="btn sm primary" href="#projects/property-estimator" data-go="property-estimator">Featured: Property Price Estimator</a></div></div>
 </section>
+
+<section id="latest" class="wrap"><h2>Latest</h2>
+<article class="latest"><div class="status">2nd runner-up · Sunway x Kiro Cybersecurity Hackathon 2026</div>
+<h3>MIRAGE: Adaptive Cyber Deception &amp; Threat Intelligence Platform</h3>
+<p>MIRAGE sets fake targets (fake APIs, databases, login pages and planted bait credentials) and turns every interaction with them into threat intelligence. Real users never touch the fake systems, so any contact is an intruder, which means near-zero false positives.</p>
+<dl><div><dt>Detected</dt><dd>Every decoy interaction is scored for hostile intent by a deterministic rules engine, while scanner noise is suppressed.</dd></div><div><dt>Connected</dt><dd>Events are correlated into one attack story and an interactive Attack Map that separates what was observed from what is inferred.</dd></div><div><dt>Responded</dt><dd>Decoys mutate under whitelisted, non-destructive policies. An evidence-grounded AI investigator advises and a human approves every action.</dd></div></dl>
+<div class="actions" style="margin-top:0"><a class="btn primary" href="https://frontend-five-gamma-48.vercel.app" target="_blank" rel="noopener">Live demo (no login)</a><a class="btn" href="#projects/mirage" data-go="mirage">Read the case study</a><a class="btn" href="https://github.com/marsshark13/kirocybersec" target="_blank" rel="noopener">Source on GitHub</a></div>
+<div class="tags"><span>FastAPI</span><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>React Flow</span><span>OpenAI API</span><span>Docker</span></div></article></section>
 
 <section id="best" class="wrap"><h2>Best work</h2><div class="best" id="best-grid"></div></section>
 
@@ -176,13 +188,16 @@ header nav{order:3;flex:0 0 100%;justify-content:flex-start}
 
 <footer id="contact"><div class="wrap">
 <h2>Let’s talk</h2>
-<p class="muted">I’m open to software development and machine learning internships.</p>
+<p class="muted">I’m open to internship opportunities and available from March to June 2027.</p>
 <div class="actions"><a class="btn primary" href="mailto:erfanhakimi04@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/erfanhakimi/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/erfanhkimi" target="_blank" rel="noopener">GitHub</a><a class="btn" href="/resume.pdf?v=2" target="_blank" rel="noopener">Resume (PDF)</a></div>
 <p class="muted" style="margin-top:28px;font-size:15px">© 2026 Erfan Hakimi</p>
 </div></footer>
 
 <script>
 const P=[
+{s:'mirage',t:'MIRAGE: Adaptive Cyber Deception &amp; Threat Intelligence Platform',c:['Web App','Security'],img:'mirage.png',tags:['FastAPI','Python','Next.js','TypeScript','PostgreSQL','React Flow','Tailwind CSS','OpenAI API','Docker'],status:'2nd runner-up · Sunway x Kiro Cybersecurity Hackathon 2026',
+d:'A cyber deception platform that sets fake APIs, databases and login pages with planted bait credentials, then turns every interaction into threat intelligence. A deterministic rules engine scores hostile intent, a correlation engine builds each attack into a step-by-step story and an interactive Attack Map, and decoys mutate automatically under whitelisted, non-destructive policies. An evidence-grounded AI investigator uses tool-calling and a validator that strips any citation not backed by a recorded event, and a human approves every recommendation.',
+p:'Security teams drown in false alerts, and it is hard to tell real attacker activity from background scanner noise.',r:'Placed 2nd runner-up (third place) at the Sunway x Kiro Cybersecurity Hackathon 2026. A live demo streams events in real time, and a full scanner-noise scenario produces zero alerts. Backed by 14 automated tests.',ro:'Team Rekt hackathon project. I handled the AI integration, frontend adjustments and the video presentation, plus some backend integration',gh:'https://github.com/marsshark13/kirocybersec',live:'https://frontend-five-gamma-48.vercel.app'},
 {s:'property-estimator',t:'Klang Valley Property Price Estimator',c:['ML','Web App'],img:'klangvalley.png',tags:['Python','scikit-learn','FastAPI','pandas'],
 d:'A supervised machine-learning web app that estimates property price per sq ft from township, tenure and property type using 2025 Malaysian transaction data. Compares a linear regression baseline against a random forest, served through a FastAPI REST API and deployed on Render.',
 p:'Price per sq ft varies a lot between townships, tenures and property types, so it is hard to tell if a listing is fairly priced.',r:'A working web application that generates price estimates from user-selected property characteristics.',ro:'Individual side project',
@@ -219,7 +234,7 @@ p:'HR examinations were handled manually, which slowed down candidate evaluation
 const SK=[['Languages',[['Python','Property Price Estimator, Color Telemetry'],['C#','Data Visualization Game, Office Chair Grand Prix'],['Dart','Hooper Buddy'],['JavaScript','Planora, Storage Purger, VibeVault'],['PHP','Planora, FELDA HR Exam System'],['SQL','FELDA HR Exam System, Planora, Hooper Buddy'],['HTML/CSS','FELDA HR Exam System, VibeVault, this portfolio']]],
 ['Tools and technologies',[['Unity','Data Visualization Game, Office Chair Grand Prix'],['Flutter','Hooper Buddy'],['FastAPI','Property Price Estimator'],['scikit-learn','Property Price Estimator'],['pandas','Property Price Estimator'],['OpenCV','Color Telemetry'],['Streamlit','Color Telemetry'],['MySQL','Planora, FELDA HR Exam System'],['SQLite','Hooper Buddy'],['Excel','FELDA HR datasets (internship)'],['Git and GitHub','Public repos for most projects'],['Render and Streamlit Cloud','Live deployments of two projects']]],
 ['Also familiar with',[['Java','From my studies, not in a portfolio project yet'],['C++','From my studies, not in a portfolio project yet']]]];
-const CE=[['3rd place, Hacktoberfest Mini Hackathon','Organised by Cradle Fund, krackeddevs, TalentLabs and Major League Hacking. Team prize: $500 in AI credits for ASEANconnect.','https://lnkd.in/p/gBGzKsJU','Read the post'],['AntsBees Certified Data Analyst (CDA)','MBOT Certified, Credsverse verified','https://credsverse.com/credentials/026b3cb3-efc3-459d-8e25-b876daf0b0d8?preview=1'],['Machine Learning with R','CognitiveClassAI, June 2026','https://courses.cognitiveclass.ai/certificates/b6c1b38786f945f297dc9424de3dc648'],['Build a Computer Vision App with Azure Cognitive Services','Coursera','https://www.coursera.org/account/accomplishments/verify/EJ5Q3TXTML7S']];
+const CE=[['2nd Runner-Up, Sunway x Kiro Cybersecurity Hackathon 2026','Team Rekt. Certificate of Achievement from Sunway Cybersecurity Club, 6 December 2026, for MIRAGE.','certificates/sunway-kiro-2nd-runner-up.pdf','View certificate'],['3rd place, Hacktoberfest Mini Hackathon','Organised by Cradle Fund, krackeddevs, TalentLabs and Major League Hacking. Team prize: $500 in AI credits for ASEANconnect.','https://lnkd.in/p/gBGzKsJU','Read the post'],['AntsBees Certified Data Analyst (CDA)','MBOT Certified, Credsverse verified','https://credsverse.com/credentials/026b3cb3-efc3-459d-8e25-b876daf0b0d8?preview=1'],['Machine Learning with R','CognitiveClassAI, June 2026','https://courses.cognitiveclass.ai/certificates/b6c1b38786f945f297dc9424de3dc648'],['Build a Computer Vision App with Azure Cognitive Services','Coursera','https://www.coursera.org/account/accomplishments/verify/EJ5Q3TXTML7S']];
 const $=id=>document.getElementById(id);
 const link=(h,l,c)=>h?`<a class="btn sm ${c||''}" href="${h}" target="_blank" rel="noopener">${l}</a>`:'';
 let cur='property-estimator';
@@ -250,7 +265,7 @@ function filter(cat,btn){
   if(cb&&cb.hidden&&first)show(first,false);
   navState();
 }
-['All','ML','Web App','Mobile App','Game','Extension'].forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=c;b.setAttribute('aria-pressed',i===0?'true':'false');b.onclick=()=>filter(c,b);$('filters').appendChild(b);});
+['All','ML','Web App','Security','Mobile App','Game','Extension'].forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=c;b.setAttribute('aria-pressed',i===0?'true':'false');b.onclick=()=>filter(c,b);$('filters').appendChild(b);});
 $('plist').innerHTML=P.map(p=>`<button type="button" class="pitem" data-s="${p.s}" data-c="${p.c}"><img src="icons/${p.img}" alt=""><b>${p.t}</b></button>`).join('');
 $('plist').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();
   const v=[...document.querySelectorAll('.pitem')].filter(b=>!b.hidden),i=v.findIndex(b=>b.dataset.s===cur),n=v[Math.max(0,Math.min(v.length-1,i+(e.key==='ArrowRight'||e.key==='ArrowDown'?1:-1)))];
@@ -262,8 +277,7 @@ $('certs').innerHTML=CE.map(([t,i,u,l])=>`<a class="card" href="${u}" target="_b
 const HFB='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#021340"/><stop offset="1" stop-color="#1d78ea"/></linearGradient></defs><rect width="400" height="300" fill="url(#g)"/><text x="200" y="140" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" fill="#fff">3rd place</text><text x="200" y="185" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#cfe3ff">Hacktoberfest Mini Hackathon</text></svg>');
 const G=[
 ['icons/hackathon1.jpg','ASEANconnect','Our team of four placed 3rd at the Hacktoberfest Mini Hackathon and won $500 in AI credits. ASEANconnect is an AI platform that helps ASEAN startups find funding and check their eligibility. I built the frontend and tested the results.','3rd place and $500 in AI credits','Hackathon','i',[['Live demo','https://startupgateway.vercel.app/'],['Source on GitHub','https://github.com/rekthackathon/HACKTOBERFEST'],['Read the post','https://lnkd.in/p/gBGzKsJU']]],
-['icons/hackathon2.jpg','Building ASEANconnect','Working on the project during the Hacktoberfest Mini Hackathon.','Coding during the event','Hackathon','i'],
-['icons/hackathon3.jpg','Hackathon participants','Group photo with the other participants of the Hacktoberfest Mini Hackathon.','Group photo at the venue','Hackathon','i'],
+['icons/kiro-hackathon.png','Sunway x Kiro Cybersecurity Hackathon','Team Rekt receiving the 2nd runner-up award at Sunway University for MIRAGE, our adaptive cyber deception platform.','2nd runner-up, December 2026','Hackathon','i',[['Live demo','https://frontend-five-gamma-48.vercel.app'],['Source on GitHub','https://github.com/marsshark13/kirocybersec']]],
 ['purger.mp4','Selective LocalStorage Purger demo','Key filtering, wildcard searching and targeted localStorage wiping in Chrome Manifest V3.','Manifest V3 key wiping showcase','Extension demo','v'],
 ['vibevault.mp4','VibeVault extension demo','Quick capture popup, right-click text selection notes and the full-tab dashboard.','Context bookmarking and dashboard walk-through','Extension demo','v'],
 ['icons/systemdev.jpg','FELDA HR Exam System development','Presenting the web-based Exam Management System prototype to FELDA HR Department stakeholders.','System proposal and workflow demo','FELDA internship','i'],
@@ -355,7 +369,7 @@ if(!still)requestAnimationFrame(loop);
 const nl=[...document.querySelectorAll('nav a')];
 const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nl.forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+e.target.id));}),{rootMargin:'-40% 0px -55% 0px'});
 document.querySelectorAll('main section, footer').forEach(el=>so.observe(el));
-const BEST=[['property-estimator','Estimates property price per sq ft from 2025 Malaysian transaction data. Live on Render.'],['data-viz-game','An open-world Unity game that teaches data visualization to undergraduates. My Final Year Project, in progress.'],['color-telemetry','Extracts color palettes and lighting trends from video with OpenCV and K-Means. Live on Streamlit Cloud.']];
+const BEST=[['property-estimator','Estimates property price per sq ft from 2025 Malaysian transaction data. Live on Render.'],['asean-funding-finder','An AI funding matcher for ASEAN startups. 3rd place at the Hacktoberfest Mini Hackathon, where I built the frontend and tested the results.'],['mirage','A cyber deception platform that turns attacker contact with fake systems into threat intelligence. 2nd runner-up at the Sunway x Kiro hackathon.']];
 $('best-grid').innerHTML=BEST.map(([sl,line])=>{const p=P.find(x=>x.s===sl);
   return `<article class="bcard"><img src="icons/${p.img}" alt="Screenshot of ${p.t}"><div><h3>${p.t}</h3>${p.status?`<div class="status" style="margin-bottom:6px">${p.status}</div>`:''}<p>${line}</p><div class="actions">${link(p.live,'Live demo','primary')}<a class="btn sm${p.live?'':' primary'}" href="#projects/${sl}">Case study</a></div><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div></div></article>`;}).join('');
 function route(){const m=location.hash.match(/^#projects\/(.+)$/);if(m){filter('All',document.querySelector('#filters .chip'));show(decodeURIComponent(m[1]),false);$('projects').scrollIntoView();}}
